@@ -2,14 +2,37 @@
 
 ### `$ cat tech-stack.yml`
 
-<table width="100%">
+<table>
   <tr>
-    <td width="50%" valign="top"><b>languages:</b><br><br><img src="./assets/stack-languages.svg" alt="Python, C#, Java, JavaScript, Dart" height="38"><br><sub>Python · C# · Java · JavaScript · Dart</sub></td>
-    <td width="50%" valign="top"><b>development:</b><br><br><img src="./assets/stack-development.svg" alt=".NET, Flutter, HTML, CSS" height="38"><br><sub>.NET · ASP.NET Core · Flutter · HTML · CSS</sub></td>
+    <td valign="top"><b>languages:</b><br><br>
+      <img src="./assets/icons/python.svg" alt="Python" title="Python" height="38">
+      <img src="./assets/icons/cs.svg" alt="C#" title="C#" height="38">
+      <img src="./assets/icons/java.svg" alt="Java" title="Java" height="38">
+      <img src="./assets/icons/js.svg" alt="JavaScript" title="JavaScript" height="38">
+      <img src="./assets/icons/dart.svg" alt="Dart" title="Dart" height="38">
+    </td>
+    <td valign="top"><b>development:</b><br><br>
+      <img src="./assets/icons/dotnet.svg" alt=".NET / ASP.NET Core" title=".NET / ASP.NET Core" height="38">
+      <img src="./assets/icons/flutter.svg" alt="Flutter" title="Flutter" height="38">
+      <img src="./assets/icons/html.svg" alt="HTML" title="HTML" height="38">
+      <img src="./assets/icons/css.svg" alt="CSS" title="CSS" height="38">
+    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><b>data_and_databases:</b><br><br><img src="./assets/stack-data.svg" alt="PostgreSQL, Kafka" height="38"><br><sub>PostgreSQL · SQL Server · Kafka · Debezium</sub></td>
-    <td width="50%" valign="top"><b>tools_and_ai:</b><br><br><img src="./assets/stack-tools.svg" alt="Docker, Git, GitHub" height="38"><br><sub>Docker · Git · GitHub · Google ADK · Gemini · Pytest</sub></td>
+    <td valign="top"><b>data_and_databases:</b><br><br>
+      <img src="./assets/icons/postgres.svg" alt="PostgreSQL" title="PostgreSQL" height="38">
+      <img src="./assets/icons/sqlserver.svg" alt="SQL Server" title="SQL Server" height="38">
+      <img src="./assets/icons/kafka.svg" alt="Kafka" title="Kafka" height="38">
+      <img src="./assets/icons/debezium.svg" alt="Debezium" title="Debezium" height="38">
+    </td>
+    <td valign="top"><b>tools_and_ai:</b><br><br>
+      <img src="./assets/icons/docker.svg" alt="Docker" title="Docker" height="38">
+      <img src="./assets/icons/git.svg" alt="Git" title="Git" height="38">
+      <img src="./assets/icons/github.svg" alt="GitHub" title="GitHub" height="38">
+      <img src="./assets/icons/adk.svg" alt="Google ADK" title="Google ADK" height="38">
+      <img src="./assets/icons/gemini.svg" alt="Gemini" title="Gemini" height="38">
+      <img src="./assets/icons/pytest.svg" alt="Pytest" title="Pytest" height="38">
+    </td>
   </tr>
 </table>
 
