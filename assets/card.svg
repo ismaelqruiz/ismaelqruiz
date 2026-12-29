@@ -27,9 +27,9 @@ path{stroke-linecap:round;fill:none}
 <text class="n" x="470" y="270">08</text><text class="b" x="526" y="270">linkedin:</text><text class="v" x="676" y="270">ismael-quispe-ruiz-203110442</text>
 <text class="n" x="470" y="296">09</text><text class="k" x="506" y="296">github:</text>
 <text class="n" x="470" y="322">10</text><text class="b" x="526" y="322">uptime:</text><text class="v" x="676" y="322" id="uptime">1 year, 6 months</text>
-<text class="n" x="470" y="348">11</text><text class="b" x="526" y="348">contributions:</text><text class="v" x="676" y="348" id="contributions">2</text>
-<text class="n" x="470" y="374">12</text><text class="b" x="526" y="374">active_days:</text><text class="v" x="676" y="374" id="active">2</text>
-<text class="n" x="470" y="400">13</text><text class="b" x="526" y="400">best_streak:</text><text class="v" x="676" y="400" id="streak">2 days</text>
+<text class="n" x="470" y="348">11</text><text class="b" x="526" y="348">contributions:</text><text class="v" x="676" y="348" id="contributions">95</text>
+<text class="n" x="470" y="374">12</text><text class="b" x="526" y="374">active_days:</text><text class="v" x="676" y="374" id="active">30</text>
+<text class="n" x="470" y="400">13</text><text class="b" x="526" y="400">best_streak:</text><text class="v" x="676" y="400" id="streak">5 days</text>
 <text class="n" x="470" y="426">14</text><text class="b" x="526" y="426">public_repos:</text><text class="v" x="676" y="426" id="repos">1</text>
 <path d="M470 464H972" stroke="#30343e"/>
 <text class="p" x="470" y="500">&gt;</text>
